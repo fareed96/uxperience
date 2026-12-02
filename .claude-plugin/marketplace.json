@@ -1,0 +1,13 @@
+{
+  "name": "uxperience",
+  "owner": {
+    "name": "Farid Alishov"
+  },
+  "plugins": [
+    {
+      "name": "uxperience",
+      "source": "./",
+      "description": "UX-first design judgement for Claude: rules distilled from one designer's own verdicts on 170+ evaluated examples, plus visual, motion and live-page tests."
+    }
+  ]
+}

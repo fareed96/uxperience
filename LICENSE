@@ -1,0 +1,49 @@
+UXperience License (free to use, no redistribution)
+
+Copyright (c) 2026 Farid Alishov. All rights reserved.
+
+"The Skill" means every file in this repository: the skill instructions, the
+reference files, the plugin and marketplace manifests, and this notice.
+
+1. Permission to use
+
+   You may install and use the Skill free of charge, for personal and
+   commercial work, including work for clients.
+
+   Designs, code, text and anything else you create while using the Skill
+   belong to you. This license places no restrictions on them.
+
+2. What you may not do
+
+   Unless the copyright holder has given you written permission, you may not:
+
+   a. copy, redistribute, republish or share the files of the Skill, in whole
+      or in part, in any form or place, including other skills, plugins,
+      agents, prompts, rule sets, datasets, documents or repositories;
+   b. publish a modified version of the Skill, a translation of it, or any
+      other work derived from its files;
+   c. sell, rent, sublicense, or include the Skill or its files in a product
+      or service, paid or free;
+   d. remove or change this notice, the copyright line or the author credit;
+   e. use the files of the Skill to train, fine-tune or evaluate a machine
+      learning model.
+
+   Installing the Skill through the official repository is not
+   redistribution. Keeping a private copy for your own use, or making
+   private changes to your own copy that you do not publish, is allowed.
+
+3. Sharing
+
+   To share the Skill, share a link to the official repository:
+   https://github.com/fareed96/uxperience
+
+4. No warranty
+
+   The Skill is provided "as is", without warranty of any kind, express or
+   implied. In no event shall the copyright holder be liable for any claim,
+   damages or other liability arising from the Skill or its use.
+
+5. Ending the license
+
+   If you break these terms, your permission to use the Skill ends
+   automatically.
