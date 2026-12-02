@@ -109,5 +109,33 @@ you chose as an "open question" in the report.
     test chose having it all arrive at once (H49). For now, the drawings inside a narrative
     scene behave as in the videos, and real interface elements as in the test; the author will
     be asked.
+15. **Ambiguities found on test pages.** On test pages built with this rulebook, the rules
+    ran into each other or into their own scope at these points; the author has not yet given
+    a verdict. If you meet one, make a choice and state it in the report:
+    - The button while loading: 006 (the label turns into the action) conflicts with H33 (the
+      label stays, a ring spins inside).
+    - Does 037 (a date is typed in one field) also cover picking an appointment day?
+    - When ~038 (four options go in a dropdown) meets S5 (the same kind of selection uses the
+      same model), which wins?
+    - Does ~032 (label inside the field) cover a floating label? How does it relate to G17?
+    - When a sticky top bar holds a critical action such as an emergency line, how do H11 (the
+      bar hides while scrolling down) and H18 (bottom bar) apply?
+    - Does 040 (icons instead of numbers) apply to ordered instructions, or only to step
+      indicators?
+    - On a long one-page site, is the single sharp corner counted per page or per screen?
+    - In a project without a brand, which comes first: the default palette or a palette drawn
+      from the subject?
+    - How does "primary action on the right" apply to a left-aligned hero?
+    - When may G11's second choice (an icon at the end, in its own circle) be used?
+    - Does S7's "motion in every section" include the form section? What is the minimum for
+      motion to count as noticeable? Does motion without displacement (colour, opacity) count
+      as dynamism?
+    - Does H03 (stops when you stop) cover short scroll-triggered motions (a stamp landing, a
+      pin dropping)?
+    - How do the Foundation's "text can be read before the motion ends" and H04 (a headline
+      that darkens word by word) fit together?
+    - Does H50 also remove sticky stacking and background colour shifts?
+    - Is a two-option switch a tab (~048) or a segmented control (009)?
+    - Does a branded showcase page need a dark theme?
 
 © 2026 Farid Alishov. Free to use. Redistribution and modified copies are not permitted. See LICENSE. Original: https://github.com/fareed96/uxperience
