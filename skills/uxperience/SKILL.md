@@ -35,6 +35,12 @@ but visual values being tools is no licence for carelessness. The first principl
 "Visual craft" (`references/visual.md`); they will grow with the author's new choices. If the
 project has a brand, the brand still comes first.
 
+Motion is part of the aim too. When the author noticed that motion was barely visible on two
+pages built with this rulebook, they said plainly: "What matters, the most critical thing, is
+dynamism." A showcase page whose motion goes unnoticed is incomplete. Motion does not replace
+the experience; it carries it (S7). Dose and technique are at the start of
+`references/motion.md`.
+
 ## Where the rulebook comes from
 
 - **100 interface examples (001–100).** The author gave a verdict on each and wrote a reason
@@ -49,7 +55,8 @@ project has a brand, the brand still comes first.
   takes on screen. The Visual craft section was also tried out on the site of a made-up
   ice-cream shop (S6). In S6 the author wrote no comment in their own words: the author
   approved the page builder's self-critique and a proposed fix with "you're right in what you
-  said".
+  said". The author's reaction to how little motion two pages for a made-up veterinary clinic
+  had is S7.
 - **50 motion questions (H01–H50).** Scroll motion, three-dimensional elements, button
   responses and transitions. Each question showed three live, playing versions of the same
   page; the author chose one.
@@ -238,6 +245,9 @@ If it conflicts with the rulebook, say so in the report.
 - [ ] Is the content real? Is sample data marked on screen?
 - [ ] Is the showcase bold but soft: few colours, a headline with character, one strong idea?
   Is the task screen plain?
+- [ ] Is the showcase page alive: an opening moment, scroll-driven motion in every section, at
+  least one narrative scene? Is the motion noticeable while scrolling? Does it also work in
+  Safari and Firefox?
 - [ ] Is motion tied to scrolling, or does it play on its own? Is it plain on action buttons?
 - [ ] With "Reduce motion" on, do sliding and rotation go away?
 - [ ] Did you run it and look? If you could not, did you say so in the report?

@@ -27,9 +27,36 @@ individual rules.
    (H29), product photos come before the 3D model (H23), a 3D object does not go behind text
    (H27), a few objects on stage (H25).
 
-These tendencies were tested on showcase pages. On a task screen (product list, cart,
-checkout, form, panel), before adding motion ask the questions under Purpose (in
-`SKILL.md`): does the motion delay reading or the task? If it does, do not add it.
+These tendencies were tested on showcase pages.
+
+**Dose: dynamism is required (S7)**
+
+On two clinic pages built with this rulebook, the author noticed that motion was barely
+visible, and said "the most critical thing is dynamism". The earlier version of the rulebook
+held motion back too much. From now on:
+
+- **Every showcase page is alive.** It has at least three layers: an orchestrated opening
+  moment (elements arrive in sequence, with a steady rhythm); at least one scroll-driven motion
+  in every section (depth, sticky storytelling, stacking or flowing cards, a counting number, a
+  line that draws itself); at least one narrative scene that shows what the product or service
+  does (P2).
+- **Motion is noticeable.** While scrolling, the person must see that something changes. A
+  20–30 px shift or a faint fade-in does not count as dynamism on its own. (This measure is
+  the rulebook compiler's inference: the motion on the two clinic pages was this size, and the
+  author did not see it.)
+- **A serious subject does not lower the dose.** A health, finance or legal page is alive too;
+  what changes is the tone: no spring, no bounce, no humour; soft, steady, measured motion.
+- **Task screens are calm but alive.** No big scenes on forms, lists and checkout; but a
+  response to every choice, fields that open softly, transitions between steps, a waiting
+  indicator and a confirmation tick that draws itself are always there. If motion delays the
+  task, do not remove it; shorten it or change its form.
+- **It works in every browser.** Do not rely only on CSS features that some browsers support
+  (such as `animation-timeline: view()`); everyone outside those browsers sees a still page.
+  Build scroll-driven motion with a small script (scroll position with
+  `requestAnimationFrame`, or `IntersectionObserver`); use the CSS feature only as an extra.
+- **Verify by looking.** Watch the motion in real time, as consecutive frames; a still
+  screenshot does not show motion. If you could not look, say so in the report.
+- With "Reduce motion" on, H50 applies as before.
 
 **On scroll**
 
